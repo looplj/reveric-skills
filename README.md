@@ -126,6 +126,11 @@
 | <a href="https://github.com/baibanbao/qu-ai-wei">baibanbao/qu-ai-wei</a> | 结合王佩写作系统、humanizer-zh 与 lieflat-less-ai-tone，区分自家稿编辑和白名单清理，保留作者声音与事实边界。 | 文字润色 | 中文、去AI味、编辑、作者声音 |
 | <a href="https://github.com/looplj/reveric-skills/tree/main/skills/seedance-20">seedance-20</a> | Seedance 2.0 导演提示词的单技能改编：镜头、素材绑定、续写和诊断按需读取，不含上游的 28 个子技能。 | 分镜与提示词 | 提示词、运镜、连续性、Seedance |
 | <a href="https://github.com/eternityspring/reelbench-skills">reelbench-skills</a> | 包含逐镜拉片分析、分镜信息同步演示与视频元数据清理技能，结合脚本测量和模型画面判断；依赖 Node 与 FFmpeg。 | 制作流程 | 拉片、分镜分析、视频处理、FFmpeg |
+| <a href="https://github.com/mariozhaofan-pixel/screenplay-generator-skill/tree/main/script-generator">script-generator</a> | 把故事点子写成可拍剧本，提炼统一的影像和运镜风格，并按剪辑点拆出对应分镜。 | 短剧编剧 | 剧本、分镜、运镜、对白 |
+| <a href="https://github.com/ohmyopictures-cmyk/short-drama-starter/tree/main/.agents/skills/short-drama-starter">short-drama-starter</a> | 用五个节拍规划一分钟短剧，提供单镜提示词写法、六种常用运镜和保持角色脸部一致的方法。 | 分镜与提示词 | 短剧、节拍、运镜、角色一致性 |
+| <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/dialogue/attitude-info-subtext">duanju-attitude-info-subtext</a> | 从态度、剧情信息和潜台词三个层面改写短剧对白，区分角色口吻，压缩过长的解释和独白。 | 短剧编剧 | 对白、潜台词、角色口吻 |
+| <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/expectation/suspense-4attr">duanju-suspense-4attr</a> | 从参与感、未知、可能性和压迫感检查悬念，梳理观众与角色的信息差，并设计兑现方式。 | 编剧方法 | 悬念、信息差、卡点 |
+| <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/revise/revise-20">duanju-revise-20</a> | 按二十项清单审查短剧大纲或成稿，定位人物、悬念和单集结构的问题，给出具体到集或场的修改建议。 | 短剧编剧 | 审稿、改稿、剧本结构 |
 
 <!-- skills-table:end -->
 
@@ -150,7 +155,7 @@ README 表格由目录生成，不手动编辑。`when_to_use` 保留在目录�
 
 ## 来源与许可
 
-当前目录收录 [Awesome Short Drama Skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 清单中的 83 个技能类项目，覆盖制作流程、短剧编剧、分镜与提示词、故事开发、编剧方法和文字润色。参考清单另列的 16 个完整应用不计入技能目录。
+首批目录收录 [Awesome Short Drama Skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 清单中的 83 个技能类项目，覆盖制作流程、短剧编剧、分镜与提示词、故事开发、编剧方法和文字润色。参考清单另列的 16 个完整应用不计入技能目录。
 
 链接、分类和部分简介依据参考清单整理，该清单采用 [CC0 1.0](https://github.com/UnderleveledBuilder/awesome-short-drama-skills/blob/main/LICENSE)。适用场景按项目用途补充，未复制第三方技能正文；条目没有经过逐项运行验收。
 

@@ -1537,5 +1537,67 @@
       "视频处理",
       "FFmpeg"
     ]
+  },
+  {
+    "name": "script-generator",
+    "description": "把故事点子写成可拍剧本，提炼统一的影像和运镜风格，并按剪辑点拆出对应分镜。",
+    "when_to_use": "已有短视频或单元剧构想，需要把场景、对白和人物行动写成剧本，再细化机位、调度和声音。",
+    "url": "https://github.com/mariozhaofan-pixel/screenplay-generator-skill/tree/main/script-generator",
+    "category": "短剧编剧",
+    "tags": [
+      "剧本",
+      "分镜",
+      "运镜",
+      "对白"
+    ]
+  },
+  {
+    "name": "short-drama-starter",
+    "description": "用五个节拍规划一分钟短剧，提供单镜提示词写法、六种常用运镜和保持角色脸部一致的方法。",
+    "when_to_use": "第一次规划 AI 短剧，或想检查单镜提示词的动作、运镜终点和角色参考图。",
+    "url": "https://github.com/ohmyopictures-cmyk/short-drama-starter/tree/main/.agents/skills/short-drama-starter",
+    "category": "分镜与提示词",
+    "tags": [
+      "短剧",
+      "节拍",
+      "运镜",
+      "角色一致性"
+    ]
+  },
+  {
+    "name": "duanju-attitude-info-subtext",
+    "description": "从态度、剧情信息和潜台词三个层面改写短剧对白，区分角色口吻，压缩过长的解释和独白。",
+    "when_to_use": "已有场稿，角色说话听起来相似，或对白交代了剧情却缺少人物立场和言外之意。",
+    "url": "https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/dialogue/attitude-info-subtext",
+    "category": "短剧编剧",
+    "tags": [
+      "对白",
+      "潜台词",
+      "角色口吻"
+    ]
+  },
+  {
+    "name": "duanju-suspense-4attr",
+    "description": "从参与感、未知、可能性和压迫感检查悬念，梳理观众与角色的信息差，并设计兑现方式。",
+    "when_to_use": "设计短剧集尾卡点，或检查分集大纲的核心悬念是否有清楚的问题、代价和回报。",
+    "url": "https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/expectation/suspense-4attr",
+    "category": "编剧方法",
+    "tags": [
+      "悬念",
+      "信息差",
+      "卡点"
+    ]
+  },
+  {
+    "name": "duanju-revise-20",
+    "description": "按二十项清单审查短剧大纲或成稿，定位人物、悬念和单集结构的问题，给出具体到集或场的修改建议。",
+    "when_to_use": "完成初稿或收到审稿意见后，要逐项核对问题证据和改法。",
+    "url": "https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/revise/revise-20",
+    "category": "短剧编剧",
+    "tags": [
+      "审稿",
+      "改稿",
+      "剧本结构"
+    ]
   }
 ]
