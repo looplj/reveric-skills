@@ -131,6 +131,7 @@
 | <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/dialogue/attitude-info-subtext">duanju-attitude-info-subtext</a> | 从态度、剧情信息和潜台词三个层面改写短剧对白，区分角色口吻，压缩过长的解释和独白。 | 短剧编剧 | 对白、潜台词、角色口吻 |
 | <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/expectation/suspense-4attr">duanju-suspense-4attr</a> | 从参与感、未知、可能性和压迫感检查悬念，梳理观众与角色的信息差，并设计兑现方式。 | 编剧方法 | 悬念、信息差、卡点 |
 | <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/revise/revise-20">duanju-revise-20</a> | 按二十项清单审查短剧大纲或成稿，定位人物、悬念和单集结构的问题，给出具体到集或场的修改建议。 | 短剧编剧 | 审稿、改稿、剧本结构 |
+| <a href="https://github.com/looplj/reveric-skills/tree/main/skills/ksr">ksr</a> | 把短剧或短片段落拆成分镜，编写角色和场景参考图、Midjourney 构图初稿及 Seedance 视频提示词。 | 分镜与提示词 | 导演分镜、参考图、Midjourney、Seedance |
 
 <!-- skills-table:end -->
 

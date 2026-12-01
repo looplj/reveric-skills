@@ -1599,5 +1599,18 @@
       "改稿",
       "剧本结构"
     ]
+  },
+  {
+    "name": "ksr",
+    "description": "把短剧或短片段落拆成分镜，编写角色和场景参考图、Midjourney 构图初稿及 Seedance 视频提示词。",
+    "when_to_use": "已有故事点子、剧本片段、参考图或分镜，需要设计镜头、建立视觉参考，或根据试生成结果修改提示词。",
+    "url": "https://github.com/looplj/reveric-skills/tree/main/skills/ksr",
+    "category": "分镜与提示词",
+    "tags": [
+      "导演分镜",
+      "参考图",
+      "Midjourney",
+      "Seedance"
+    ]
   }
 ]
