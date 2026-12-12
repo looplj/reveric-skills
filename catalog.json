@@ -1612,5 +1612,21 @@
       "Midjourney",
       "Seedance"
     ]
+  },
+  {
+    "name": "facial-expression-prompting",
+    "description": "把一句模糊的人物情绪写成有动机、微表情递进、镜头和声音配合的完整视频提示词。",
+    "when_to_use": "需要为人物特写、情绪反应、微表情或对话表演写视频提示词，或把已有场景补上一段可插入的表演指令。",
+    "url": "https://github.com/zhouwei713/facial-expression-prompting",
+    "category": "分镜与提示词",
+    "tags": [
+      "提示词",
+      "表演",
+      "微表情",
+      "Seedance",
+      "Sora",
+      "可灵 Kling",
+      "Veo"
+    ]
   }
 ]
